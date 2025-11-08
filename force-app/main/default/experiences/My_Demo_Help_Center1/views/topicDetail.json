@@ -1,0 +1,84 @@
+{
+  "appPageId" : "637128a7-d415-4184-a49c-2ef7e9a6c3a0",
+  "componentName" : "siteforce:sldsTwoCol84SidebarFeaturedLayout",
+  "dataProviders" : [ ],
+  "id" : "eb98d631-a436-4768-8787-0c92b6656e7f",
+  "label" : "Topic Detail",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "uniqueNameOrId" : "{!topicId}"
+      },
+      "componentName" : "forceCommunity:breadcrumbs",
+      "id" : "74f2b589-7362-451c-8943-fb1210f28e8a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "bannerText" : "",
+        "bannerTextWithKnowledge" : "Explore other <a href=\"javascript:void(0)\" class=\"headlineArticles\">articles</a> and <a href=\"javascript:void(0)\" class=\"headlineDiscussions\">discussions</a> on this topic.",
+        "bannerTextWithoutKnowledge" : "Explore other <a href=\"javascript:void(0)\" class=\"headlineDiscussions\">discussions</a> on this topic.",
+        "pageType" : "topic",
+        "showSubTopics" : true,
+        "title" : "Where Does Title Show",
+        "uniqueNameOrId" : ""
+      },
+      "componentName" : "forceCommunity:headline",
+      "id" : "dc025891-7f1c-436d-904a-29732d7790a8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d0da101a-3b1b-421e-87db-95d6e82c1db6",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "4bf1d403-9b42-407d-8536-76eb639c5ce0",
+    "regionName" : "featured",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "articleListPageSize" : 10,
+        "showTitle" : false,
+        "title" : "Related In This Section",
+        "topicId" : "{!topicId}"
+      },
+      "componentName" : "selfService:topicRelatedArticle",
+      "id" : "20fd9fc9-8f37-405b-ae3c-d23f76603e38",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8dc39311-49a0-4024-9236-e19d7e95bfa3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1265a374-d7d5-4f08-a671-16545f54596d",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "0c0a237d-e908-441b-a32f-1bbd99a5cf36",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "{!Record.Description}",
+        "title" : "{!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "a16a650d-4dbf-4cd2-8856-737533f4e929",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "aa74c6ca-5ae3-43fe-a961-25b5180ba3da",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "topic"
+}

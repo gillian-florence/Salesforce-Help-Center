@@ -1,0 +1,83 @@
+{
+  "appPageId" : "637128a7-d415-4184-a49c-2ef7e9a6c3a0",
+  "componentName" : "siteforce:sldsThreeCol444Layout",
+  "dataProviders" : [ ],
+  "id" : "aeb04ac3-cdf1-4aef-97a6-819b2e8d8d4a",
+  "label" : "Home",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "maxWidth" : 100,
+        "overlayColor" : "rgba(136, 143, 159, 0.08)",
+        "overlayHoverColor" : "",
+        "radius" : 0,
+        "showTitle" : false,
+        "textAlignment" : "center",
+        "textBgColor" : "rgba(0, 0, 0, 0)",
+        "textBgHoverColor" : "rgb(230, 240, 250)",
+        "textColor" : "rgb(235, 239, 242)",
+        "textHoverColor" : "rgb(74, 144, 226)",
+        "textPosition" : "center center",
+        "title" : "Featured Topics"
+      },
+      "componentName" : "forceTopic:featuredTopics",
+      "id" : "b26741b2-65f6-4674-b20f-be40e0b210fa",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6445c5d9-010f-4b5e-8e93-113ad4db74ae",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "c7f82792-eee5-4e17-a397-587fc89722b8",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "8af10424-a8f4-48bf-8050-cf75f2626680",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "numberOfArticles" : 5,
+        "showTitle" : false,
+        "title" : "Top Articles",
+        "topicList" : [ {
+          "isPublic" : true,
+          "name" : "0TOaj000000F1rrGAC"
+        } ]
+      },
+      "componentName" : "forceCommunity:topArticleList",
+      "id" : "4b9ae228-afed-4757-a764-826a54c3ee46",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9cf76e5a-2deb-47dd-b4d1-877853e2bdf2",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "f190628b-445e-41ab-ab2e-a464492f7d18",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "dcd9b345-32ad-4c3d-a32a-c07fe4775f88",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "447f6b6d-5bde-4bdb-8070-0b30fb5a55bd",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Home",
+  "type" : "view",
+  "viewType" : "home"
+}

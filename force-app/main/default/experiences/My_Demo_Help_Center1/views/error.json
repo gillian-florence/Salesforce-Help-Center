@@ -1,0 +1,48 @@
+{
+  "appPageId" : "637128a7-d415-4184-a49c-2ef7e9a6c3a0",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "16d4acc5-05b9-4e0e-81ff-2a951db175a9",
+  "label" : "Error",
+  "regions" : [ {
+    "id" : "9283e897-8c8f-413b-a547-8e7ed17f3c8a",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<div style='text-align: center;'>Invalid Page</div>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "b2c410a8-f556-48dd-8f67-3e4884263c6e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d1411ed7-cae6-423f-a90a-6ab9d7437bfd",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "870b9907-f160-4032-998e-fd0ff03dfc29",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Error"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "b3bda138-3a11-4c44-9f53-3b63f6399257",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5953720a-34d6-472a-9cbb-bd4975bc9071",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "error"
+}
